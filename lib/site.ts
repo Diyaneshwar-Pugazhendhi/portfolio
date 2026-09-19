@@ -45,13 +45,13 @@ export const certifications: Certification[] = [
     date: "2026",
   },
   {
-    name: "Claude 101",
-    issuer: "Anthropic",
+    name: "AI Fluency Foundation",
+    issuer: "AI Provider",
     date: "2026",
   },
   {
     name: "AI Fluency for Students",
-    issuer: "Anthropic",
+    issuer: "AI Provider",
     date: "2026",
   },
 ];
